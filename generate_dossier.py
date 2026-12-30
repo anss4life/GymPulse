@@ -1197,8 +1197,7 @@ def deployment_flowables():
     fl.append(B("Before each release, a full database backup and a copy of the previous application build are retained."))
     fl.append(B("If a deployment fails, the previous build is restored and the database is rolled back to the pre-release backup."))
     fl.append(P("7.4 GitHub Repository Link", "h2"))
-    fl.append(P("<b>GitHub Repository:</b>  https://github.com/<your-username>/GymPulse  "
-                "<i>(to be inserted by the student)</i>", "body"))
+    fl.append(P("<b>GitHub Repository:</b>  https://github.com/anss4life/GymPulse", "body"))
     fl.append(P("7.5 Live Application URL", "h2"))
     fl.append(P("<b>Live Demo:</b>  https://gympulse.<your-domain>.com  "
                 "<i>(to be inserted by the student)</i>", "body"))
